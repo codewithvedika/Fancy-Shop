@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Slider Height */
+.fashion-slider,
+.carousel,
+.carousel-item {
+    height: 70vh;
+}
+
+/* Slide Backgrounds */
+.slide-1 {
+    background: url("https://fancy-shop-1.myshopify.com/cdn/shop/files/6.jpg?v=1613535703") center/cover no-repeat;
+}
+
+.slide-2 {
+    background: url("https://fancy-shop-1.myshopify.com/cdn/shop/files/7_6f72b12d-d2f5-4fa5-a1de-25b2ac42a10d.jpg?v=1613535703") center/cover no-repeat;
+}
+
+/* Text */
+.text-content h1 {
+    font-size: 42px;
+    font-weight: 600;
+    color: #666;
+}
+
+.text-content p {
+    font-size: 22px;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.slider-btn {
+    border: 1px solid rgba(162, 141, 141, 0.323);
+    color: #777;
+    padding: 12px 30px;
+    margin-right: 15px;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+/* AQUA HOVER */
+.slider-btn:hover {
+    background-color: #00cfcf;
+    border-color: #00cfcf;
+    color: #fff;
+}
+
+/* Arrow Style */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    /* background-color: #00cfcf; */
+    border-radius: 50%;
+    padding: 15px;
+}
